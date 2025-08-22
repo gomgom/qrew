@@ -1,5 +1,8 @@
 # QREW (QR Executor for Windows) Dependencies
 
+# For fast numerical operations (processing QR code coordinates)
+numpy
+
 # For QR code decoding from images
 pyzbar
 
