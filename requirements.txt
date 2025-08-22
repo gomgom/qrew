@@ -1,0 +1,16 @@
+# QREW (QR Executor for Windows) Dependencies
+
+# For QR code decoding from images
+pyzbar
+
+# For screen capture and image manipulation
+Pillow
+
+# For global hotkey listening
+pynput
+
+# For system tray icon
+pystray
+
+# For Windows-specific APIs (Mutex, Monitor info, etc.)
+pywin32
